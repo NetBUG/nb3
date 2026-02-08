@@ -1,0 +1,226 @@
+
+
+
+
+Logging started ...
+
+2021-09-22 23:00:53+0300 > sudo cat /re<BckSp><BckSp>var/log/<LShft>X<Tab><Tab><BckSp><Tab><Tab><BckSp><BckSp><BckSp><BckSp>tp<BckSp>mp/<Tab><LShft>X<Tab>
+2021-09-22 23:01:29+0300 > <Enter>sudo rebot<BckSp>ot
+2021-09-22 23:01:36+0300 > <Enter>
+
+Logging stopped at 2021-09-22 23:01:36+0300
+
+Logging started ...
+
+2021-09-22 23:02:21+0300 > 
+2021-09-22 23:02:52+0300 > <Enter>slrc
+2021-09-22 23:02:54+0300 > <Enter>alex
+2021-09-22 23:02:58+0300 > <Enter>ps -<LShft>A <LShft>| grep log
+2021-09-22 23:03:14+0300 > <Enter>mced<BckSp><BckSp><BckSp><BckSp><BckSp>sudo crontab -l
+2021-09-22 23:03:27+0300 > <Enter>alex
+2021-09-22 23:03:29+0300 > <Enter>sudo cat /lib<BckSp><BckSp><BckSp>ca<BckSp><BckSp>var/l<BckSp>tmp/<LShft>X<Tab>
+2021-09-22 23:04:39+0300 > <Enter>sudo<BckSp><BckSp><BckSp><BckSp><BckSp>mcedit <LShft>~?.<BckSp><BckSp><RShft>/.bash<LShft>_hi<Tab>
+2021-09-22 23:04:49+0300 > <Enter><Down><Up><F8><#+32><F8><F8><F8><F8><F8><F8><F2>
+2021-09-22 23:04:57+0300 > <Enter>mcedit <LShft>~?.<BckSp><BckSp>/.ba<Tab><LShft><#+8><BckSp><#+3>h<LShft>_<BckSp><#+22>mc
+2021-09-22 23:05:18+0300 > <Enter><LCtrl><Right><Down><End><Up><Up><Up><Up><Up><F3><F3><F4><F8><F8><F8><F8><F2>
+2021-09-22 23:05:35+0300 > <Enter><Esc><Esc>mc
+2021-09-22 23:06:04+0300 > <Enter><Down><End><Up><Up><Up><Up><F3><F3><Up><F3><F3><Down><#+11><Up><F3><F3>
+
+z<BckSp>alex
+2021-09-23 00:02:09+0300 > <Enter>
+
+Logging stopped at 2021-09-23 00:02:29+0300
+
+Logging started ...
+
+2021-09-27 12:51:24+0300 > 
+
+
+2021-09-27 13:03:27+0300 > <Enter>alex
+2021-09-27 13:03:36+0300 > <Enter>gpartedsudo apt install gparted
+2021-09-27 13:05:09+0300 > <Enter>alex
+2021-09-27 13:05:12+0300 > <Enter>y
+2021-09-27 13:05:14+0300 > <Enter>alex
+2021-09-27 13:05:30+0300 > <Enter>Logging started ...
+
+2021-09-27 21:53:53+0300 > 
+2021-09-27 21:54:41+0300 > <Enter>alex
+2021-09-27 21:54:43+0300 > <Enter>sudo apt update
+2021-09-27 21:55:04+0300 > <Enter>alex
+2021-09-27 21:55:06+0300 > <Enter>apt upgrade crushed cause of power loss
+2021-09-27 21:55:58+0300 > <Enter><LCtrl>c
+2021-09-27 21:56:40+0300 > c<LCtrl><LShft>V<LCtrl><LShft>V<LCtrl><#+14><LCtrl>c
+2021-09-27 21:56:56+0300 > c<LAlt><Tab><LShft><LCtrl>V
+2021-09-27 21:57:00+0300 > <Enter><LCtrl>c
+2021-09-27 21:57:17+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-27 21:57:20+0300 > <Enter>sudo dpkg --configure -a
+2021-09-27 21:57:42+0300 > <Enter><LCtrl><LShft>V
+2021-09-27 21:59:00+0300 > <Enter>u<BckSp>y
+2021-09-27 21:59:05+0300 > <Enter><LAlt><Tab><Down><Down><Down><#+12><Up><#+26><Up><#+13><Down><#+36><Up><Up><LAlt><Tab>sudo apt upgrade
+2021-09-27 21:59:40+0300 > <Enter>y
+2021-09-27 21:59:43+0300 > <Enter>
+
+<RShft>>>>><Right><Right><Right><Left><Left><Right><Right><Left><Right><Right><Right><Left><Left><Left><Left><Left><Left><Left>ad n<Down>
+2021-09-27 22:04:23+0300 > <Enter>sudo ap <BckSp>t clean
+2021-09-27 22:06:50+0300 > <Enter><LCtrl>c
+2021-09-27 22:07:08+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-27 22:07:12+0300 > <Enter>y<BckSp>n<BckSp>y
+2021-09-27 22:07:33+0300 > <Enter>battery <Down> ubuntu
+2021-09-27 22:09:25+0300 > <Enter>
+
+alex
+2021-09-27 23:25:25+0300 > <Enter>sudo snap install nxtcloud<Left><Left><Left><Left><Left><Left><Left>e
+2021-09-27 23:26:02+0300 > <Enter>alex
+2021-09-27 23:26:05+0300 > <Enter>
+2021-09-27 23:26:11+0300 > <Enter><Esc>exi<BckSp><BckSp><BckSp>sudo snap remove nextcloud
+2021-09-27 23:27:29+0300 > <Enter><Up><Up><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp>telegram
+2021-09-27 23:28:17+0300 > <Enter><Up>m
+2021-09-27 23:28:21+0300 > <Enter><Up><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp>blender
+2021-09-27 23:28:29+0300 > <Enter><Up> --classic
+2021-09-27 23:28:50+0300 > <Enter>telegramalex
+2021-09-27 23:29:30+0300 > <Enter>blenderalex
+2021-09-27 23:32:08+0300 > <Enter>alex
+2021-09-27 23:36:38+0300 > <Enter><Down><Down><#+7><Down><Down><Down><Down><Down><Down><Down><Down><Down><Down><Down><Up><#+18><Down><#+18><Down><Down><Down><Down><Down><#+8><Down><Down><#+6><Down><Down><#+10><Down><#+7><Down><Down><#+21><Down><#+87><Down><#+12><Down><Down><#+10><Down><#+12><Down><#+9><Down><#+9><Down><Down><Down><Down><Down><Down><Down><#+9><Down><Down><Down><#+9><Down><#+11><Down><#+13><Down><Down><Down><#+10><Down><#+16><Down><#+8><Down><Down><Down><Down><Down><Down><#+12><Down><Down><Down><Down><Down><#+15><Down><#+12><Down><#+22><Down><#+15><Down><#+4><Up><#+12><Down><#+16><Down><#+19><Down><#+9><Down><Down><#+13><Down><#+14><Down><#+11><Down><#+20><Down><#+11><Down><#+13><Down><#+9><Down><Up><#+7><Up><Down><#+9><Down><#+9><Down><#+9><Down><Down><#+2><Down><#+1><Down><Down><#+8><Up><#+12><Down><#+13><Down><#+4><Down><#+9><Up><#+2><Up><Up><Down><Down><Down><Down><#+9><Down><#+7><Down><#+8><Down><Down><Down><#+3><Down><Down><Down><Down><Down><Down><#+11><Down><Down><Down><Down><Down><#+4><Down><Down><#+3><Down><Down><Down><#+9><Down><#+19>touchpad ubuntu s shaking
+2021-09-27 23:47:41+0300 > <Enter><LCtrl>c
+2021-09-27 23:50:27+0300 > c<LCtrl><LShft>V
+2021-09-27 23:50:33+0300 > <Enter>alex
+2021-09-27 23:50:36+0300 > <Enter>y
+2021-09-27 23:50:40+0300 > <Enter><Down><Right>
+2021-09-27 23:53:37+0300 > <Enter>
+
+Logging stopped at 2021-09-27 23:53:40+0300
+
+Logging started ...
+
+2021-09-28 05:19:37+0300 > 
+
+Logging stopped at 2021-09-28 02:20:33+0300
+
+Logging started ...
+
+2021-09-28 05:35:46+0300 > 
+2021-09-28 02:37:13+0300 > <Enter>alex
+2021-09-28 02:37:17+0300 > <Enter><LCtrl><LAlt>tsynclient
+2021-09-28 02:41:53+0300 > <Enter><LCtrl><LShft>c
+2021-09-28 02:42:07+0300 > C<LCtrl><LShft>V
+2021-09-28 02:42:11+0300 > <Enter>alex
+2021-09-28 02:42:15+0300 > <Enter>sudo reboot now
+2021-09-28 02:42:28+0300 > <Enter>
+
+Logging stopped at 2021-09-28 02:42:32+0300
+
+Logging started ...
+
+2021-09-28 02:43:17+0300 > alex
+2021-09-28 02:43:47+0300 > <Enter>alex
+2021-09-28 02:43:49+0300 > <Enter><LCtrl><LAlt><LMeta><#+1><LAlt>tsynclient
+2021-09-28 02:45:51+0300 > <Enter><Up><Up><Left><Left><Left><#+29><Del><#+24><LCtrl><LShft>c
+2021-09-28 02:46:26+0300 > C<LCtrl>v<LCtrl><LShft>V<LCtrl>v
+2021-09-28 02:46:44+0300 > <Enter><LCtrl>c
+2021-09-28 02:49:21+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 02:49:27+0300 > <Enter>alex
+2021-09-28 02:49:29+0300 > <Enter><Up><Left><#+20><Del><#+26> updae<BckSp>te
+2021-09-28 02:49:44+0300 > <Enter><Up><Up>
+2021-09-28 02:49:48+0300 > <Enter><LCtrl><LShft>V<LCtrl>v
+2021-09-28 02:52:53+0300 > <Enter>synaptics<Up>
+2021-09-28 02:55:10+0300 > <Enter><Up><Up><Up><Up>
+2021-09-28 02:55:15+0300 > <Enter>su<BckSp>ynclient <Left><#+11><Left><BckSp><Down>
+2021-09-28 02:55:31+0300 > <Enter><LShft><LCtrl>T driver<Down>
+2021-09-28 02:56:32+0300 > <Enter><LCtrl>c
+2021-09-28 02:56:46+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 02:56:49+0300 > <Enter><LCtrl>c
+2021-09-28 02:57:06+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 02:57:09+0300 > <Enter><LCtrl>v
+2021-09-28 02:57:20+0300 > <Enter><LCtrl>c
+2021-09-28 02:58:06+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 02:58:10+0300 > <Enter>
+2021-09-28 02:58:18+0300 > <Enter><Up><Up>
+2021-09-28 02:58:26+0300 > <Enter> installation
+2021-09-28 02:58:45+0300 > <Enter><BckSp><#+18><LCtrl>v
+2021-09-28 02:59:23+0300 > <Enter><LCtrl>v
+2021-09-28 02:59:28+0300 > <Enter><LCtrl>c
+2021-09-28 02:59:49+0300 > c<LAlt><Tab><Tab><LCtrl><LShft>V
+2021-09-28 02:59:53+0300 > <Enter>y
+2021-09-28 02:59:56+0300 > <Enter>
+
+<Up><Left><#+12><Left><Right><BckSp><#+13><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp>
+2021-09-28 03:00:39+0300 > <Enter><LCtrl>r touchpad driver ubuntu
+2021-09-28 03:03:13+0300 > <Enter><Down><Down><Down><Down><Up><Right><LCtrl>c
+2021-09-28 03:04:06+0300 > c<LAlt><Tab><Tab><Tab><LCtrl><LShft>V<BckSp><#+42><BckSp><BckSp><BckSp><#+1><Esc><Esc><BckSp><BckSp><BckSp>exit
+2021-09-28 03:04:18+0300 > <Enter>xinput list
+2021-09-28 03:04:40+0300 > <Enter><LCtrl>c
+2021-09-28 03:05:15+0300 > c<LCtrl><LShft>V
+2021-09-28 03:05:19+0300 > <Enter><LCtrl>c
+2021-09-28 03:07:00+0300 > c<LCtrl>v
+2021-09-28 03:07:06+0300 > <Enter>synclient -l
+2021-09-28 03:07:42+0300 > <Enter> alex
+2021-09-28 03:16:56+0300 > <Enter><Down><Down><#+8><Down><#+9><Down><#+9><Down><Down><Down><Down><Down>alex
+2021-09-28 03:26:16+0300 > <Enter><Right><RShft><Right><LCtrl>c
+2021-09-28 03:26:46+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 03:26:50+0300 > <Enter><LCtrl>c
+2021-09-28 03:27:17+0300 > c<LAlt><Tab><LCtrl><LShft>V
+2021-09-28 03:27:21+0300 > <Enter><LCtrl>c
+2021-09-28 03:27:38+0300 > c<LAlt><Tab>cd <LShft><LCtrl>V
+2021-09-28 03:27:42+0300 > <Enter>ll
+2021-09-28 03:27:46+0300 > <Enter>cd ./xo<Tab>
+2021-09-28 03:28:02+0300 > <Enter>ll
+2021-09-28 03:28:03+0300 > <Enter>ls
+2021-09-28 03:28:08+0300 > <Enter>list
+2021-09-28 03:28:12+0300 > <Enter>list files in folder ubuntu
+2021-09-28 03:28:28+0300 > <Enter>ls
+2021-09-28 03:28:39+0300 > <Enter><Up><Up><Up><Up><Up>
+2021-09-28 03:28:51+0300 > <Enter><Up><Up><Up><Up><Up><Up><Up><Up>
+2021-09-28 03:28:59+0300 > <Enter>ls
+2021-09-28 03:29:00+0300 > <Enter>sudo nano xo<Tab>
+2021-09-28 03:29:20+0300 > <Enter>alex
+2021-09-28 03:29:22+0300 > <Enter><LCtrl>x<Up><Up><Up><Up><Up><Down>
+2021-09-28 03:29:32+0300 > <Enter><LCtrl>w<LCtrl>w<LCtrl><LShft>T<LCtrl>w<LCtrl>w<LCtrl>wsudo nano touchpad.conf<LAlt><Tab><LAlt><Tab>
+2021-09-28 03:31:14+0300 > <Enter><Esc><LCtrl>xxinput list
+2021-09-28 03:33:16+0300 > <Enter>man xorg.conf
+2021-09-28 03:34:12+0300 > <Enter><LCtrl>c
+2021-09-28 03:34:38+0300 > c<LAlt><Tab><LAlt><Tab>q<Up><Up><Up><Left><#+9><Right><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><BckSp><KP6><Left><NumLk><KP5><KP0>-synaptics
+2021-09-28 03:35:50+0300 > <Enter><LCtrl>v<LCtrl>u<LCtrl>u
+
+Logging stopped at 2021-09-28 03:36:27+0300
+
+Logging started ...
+
+2021-09-28 16:16:43+0300 > <Esc><Esc><Esc>  <BckSp>alex
+2021-09-28 13:21:03+0300 > <Enter><Right>
+2021-09-28 13:21:22+0300 > <Enter>
+
+Logging stopped at 2021-09-28 13:21:25+0300
+
+Logging started ...
+
+2021-09-29 22:47:38+0300 > 
+
+Logging stopped at 2021-09-29 19:48:21+0300
+
+Logging started ...
+
+2021-09-30 02:42:36+0300 > 
+
+Logging stopped at 2021-09-29 23:43:50+0300
+
+Logging started ...
+
+2021-09-30 00:44:53+0300 > 
+2021-09-30 00:45:22+0300 > <Enter>alex
+2021-09-30 00:45:25+0300 > <Enter><Down><Down><Down><Down><Down><Down><Down><Down><Down><Down>
+
+Logging stopped at 2021-09-30 00:53:47+0300
+
+Logging started ...
+
+2021-10-01 20:10:43+0300 > 
+
+Logging stopped at 2021-10-01 17:28:32+0300
+
+Logging started ...
+
+2021-10-01 21:31:00+0300 > 
+
+
+
+

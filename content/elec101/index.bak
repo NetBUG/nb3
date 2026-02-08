@@ -1,0 +1,57 @@
+---
+Title: Kурс цифровой электроники, МИСиС
+---
+
+# Курс цифровой электроники
+Дорогие студенты!
+
+На этой странице Вы можете получить дополнительные материалы к курсу цифровой электроники.
+Пожалуйста, в ближайшее времмя заполните [опрос](https://docs.google.com/forms/d/192sOZfrF1kikg2gKA7UwP192ZzjKUm3eKCcSGYKDmyY)
+
+[Дифзачёт 24.05.2019](https://forms.gle/Ba41c9nBGCJQGkgd7)
+
+Дополнительные материалы доступны на *\\10.1.200.26\diskz\Study\Electronics\Elec101* (*Z:\Study\Electronics\Elec101*)
+
+Слайды (возможнны обновления и PDF):
+ * [Лекция 1. Электрические цепи](/public/digielec_1.pdf)
+ * [Лекция 2. Мощность, переменный ток](/public/digielec_2.1.pdf)
+ * [Лекция 3. Компоненты. R, C, L](/public/digielec_3.pdf)
+ * [Лекция 4. Диоды. Светодиоды](/public/digielec_4.pdf)
+ * [Лекция 5. Активные компоненты: транзисторы](/public/digielec_5.pdf)
+ * [Лекция 6. Операционные усилители](/public/digielec_6.pdf)
+ * [Лекция 7. Теория надёжности. Монтаж](/public/digielec_7.pdf)
+ * [Лекция 8. Цифровые сигналы. Датчики. MEMS](/public/digielec_8.pdf)
+
+ * [Дополнительный материал про светодиодные ленты](https://docs.google.com/presentation/d/1xu6Rvb25N3LfjXZotPVYXUeMVxBO9LOmPpahY6K9iRk/edit?usp=sharing)
+ 
+[Онгоинг: компоненты](https://docs.google.com/presentation/d/1DdoExaYEpYly51zH6wIPWN-3DsCu8TgIyhHw17Uuwqg), [Онгоинг 2: блоки и схемы](https://docs.google.com/presentation/d/1XM_liqSs-XzZloXltJreqeeO0-2UESkwCKDaws4Xpl0)
+
+
+[//]: <> ( [Онгоинг, программирование](https://docs.google.com/presentation/d/1aSuIbbbZ2hY6efN_grTeb2IH-yJP1yA5hUJRmkdJVAw/edit?usp=sharing) )
+[//]: <> ( * [Лекция 9. Программирование. Основы языка С](/public/prog1.pdf) )
+
+# Материалы сезона 2016-2017
+
+**Внимание!** Пожалуйста, заполните форму проектов. Можно работать индивидуально и в группах. Я буду по возможности давать рекомендации по использованию готовых ресурсов.
+[Ссылка на https://docs.google.com/](https://docs.google.com/spreadsheets/d/14LQFZWlbYv9bmBrb15lkqrAISNzqn8_pWaEYfLGJPRU/edit#gid=0)
+
+Если Вы хотите собрать проект в компактном виде, ознакомьтесь со [списком доступных платформ для IoT](http://www.postscapes.com/internet-of-things-hardware/).
+Одним удачных и недорогих вариантов будет [ESP8266](https://esp8266.ru/modules-esp8266/) - определитесь с необходимыми функциями и версией модуля. Другим вариантом, который будет работать не только в домашней Wi-Fi сети, может быть [Particle](https://store.particle.io/#photon), но при этом Вы зависите от стороннего сервиса.
+
+Слайды:
+ * [Лекция 1. Электрическая цепь](https://www.dropbox.com/s/2d79t6qdehbvzbo/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%201.pdf?dl=1)
+ * [Лекция 2. Мощность и тепловыделение](https://www.dropbox.com/s/e5jypqlc7oqeh2e/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%202.pdf?dl=1)
+ * [Лекция 3. Пассивные компоненты](https://www.dropbox.com/s/w81b2lpbij4y8bx/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%203.pdf?dl=1)
+ * [Лекция 4. Активные компоненты](https://www.dropbox.com/s/33dvs401na93k7p/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%204.pdf?dl=1)
+ * [Лекция 5. Операционные усилители](https://www.dropbox.com/s/chxyzogtt3dr6ls/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%205.pdf?dl=1)
+ * [Лекция 6. Двигатели](https://www.dropbox.com/s/h70kwj8s4wqz31q/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%206.pdf?dl=1)
+ * [Лекция 7. Прикладные схемы](https://www.dropbox.com/s/g8rqxf0zr27popu/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%207.pdf?dl=1)
+ * [Лекция 8. Микроконтроллеры и Arduino](https://www.dropbox.com/s/g6aikaqdeo104o5/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F%D0%9E%D0%AD%208.pdf?dl=1)
+
+Раздаточные материалы:
+ * [Раздатка 1. Практика по закону Ома](https://www.dropbox.com/s/0ill3c9pjrafn1c/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%201.pdf?dl=1)
+ * [Раздатки 2-3. Практика по простым цепям](https://www.dropbox.com/s/a8ntbe19p1iedb7/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%202-3.pdf?dl=1)
+ * [Раздатка 4. Практика по цепям на транзисторах](https://www.dropbox.com/s/wjsntnv8i0bm157/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B0%204.pdf?dl=1)
+ * Практикум 5. Измерение напряжения, тока, сопротивления и ёмкости. Пользование осциллографом, измерение частоты
+ * Практикум 6. Проектирование и изготовление печатной платы в Eagle
+ * Схемы одно- и мультивибратора, подключение силовой нагрузки приведены в лекциях 7-8.
